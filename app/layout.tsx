@@ -5,6 +5,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ChatBot from '@/components/ChatBot';
 import StickyBookingButton from '@/components/StickyBookingButton';
+import ReservationMaintenanceOverlay from '@/components/ReservationMaintenanceOverlay';
 
 const playfair = Playfair_Display({
   subsets: ['latin'],
@@ -141,6 +142,7 @@ export default function RootLayout({
         <Footer />
         <ChatBot />
         <StickyBookingButton />
+        <ReservationMaintenanceOverlay />
       </body>
     </html>
   );

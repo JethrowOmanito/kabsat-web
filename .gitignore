@@ -18,6 +18,9 @@ build/
 # Vercel
 .vercel
 
+# TypeScript
+tsconfig.tsbuildinfo
+
 # Misc
 .DS_Store
 *.pem
