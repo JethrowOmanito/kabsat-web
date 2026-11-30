@@ -14,6 +14,11 @@ const config: Config = {
         stone: '#1C1917',
         linen: '#F5F0E8',
         ivory: '#FAFAF7',
+        // Pre-revamp names still used across pages; mapped onto the current palette
+        coral: '#A86B4C',
+        sunset: '#C08A5B',
+        ocean: '#2F4F4F',
+        sand: '#E8DCC4',
       },
       fontFamily: {
         playfair: ['var(--font-playfair)', 'Georgia', 'serif'],

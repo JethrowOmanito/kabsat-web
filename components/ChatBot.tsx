@@ -151,8 +151,8 @@ export default function ChatBot() {
         aria-label={isOpen ? 'Close chat' : 'Open chat assistant'}
         className={`fixed bottom-20 right-4 md:bottom-6 z-50 flex items-center gap-2 px-4 py-3 rounded-full shadow-lg transition-all duration-300 hover:scale-105 ${
           isOpen
-            ? 'bg-gray-700 text-white'
-            : 'bg-gradient-to-br from-coral to-sunset text-white'
+            ? 'bg-gray-700 text-white ring-1 ring-gold/60'
+            : 'bg-stone text-ivory ring-1 ring-gold/60 hover:bg-dusk'
         }`}
       >
         {isOpen ? (
