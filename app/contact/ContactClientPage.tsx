@@ -75,6 +75,10 @@ export default function ContactClientPage() {
     const errors = validateContact();
     setContactErrors(errors);
     if (Object.keys(errors).length > 0) return;
+    // No mail backend yet: hand the message to the visitor's email app
+    const subject = `Website enquiry from ${contactForm.name}`;
+    const body = `${contactForm.message}\n\n— ${contactForm.name} (${contactForm.email})`;
+    window.location.href = `mailto:kabsatlaunion@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     setContactStatus('success');
   }
 
@@ -365,8 +369,11 @@ export default function ContactClientPage() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                     </svg>
                   </div>
-                  <h3 className="font-playfair text-xl font-bold text-gray-900 mb-2">Message Sent!</h3>
-                  <p className="text-gray-600">We&apos;ll get back to you within 24 hours.</p>
+                  <h3 className="font-playfair text-xl font-bold text-gray-900 mb-2">Almost there!</h3>
+                  <p className="text-gray-600">
+                    Your email app should open with your message ready — just press send. If it didn&apos;t open, email us at{' '}
+                    <a href="mailto:kabsatlaunion@gmail.com" className="text-ocean underline">kabsatlaunion@gmail.com</a>.
+                  </p>
                 </div>
               ) : (
                 <form onSubmit={handleContactSubmit} noValidate className="space-y-5">

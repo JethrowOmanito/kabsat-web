@@ -19,6 +19,7 @@ const config: Config = {
         sunset: '#C08A5B',
         ocean: '#2F4F4F',
         sand: '#E8DCC4',
+        tide: '#F5F0E8',
       },
       fontFamily: {
         playfair: ['var(--font-playfair)', 'Georgia', 'serif'],
