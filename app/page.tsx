@@ -79,7 +79,7 @@ async function getGoogleReviews(): Promise<{
 }
 
 export const metadata: Metadata = {
-  title: 'Filipino Kitchen & Bar by the Beach',
+  title: { absolute: 'Kabsat La Union | Beachfront Filipino Restaurant in San Juan' },
   description:
     'Kabsat La Union is a beachfront Filipino restaurant in Urbiztondo, San Juan, La Union. Enjoy fresh seafood, Ilocano classics, handcrafted cocktails, and unforgettable sunset views.',
   alternates: {
