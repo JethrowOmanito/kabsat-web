@@ -5,13 +5,13 @@ export const metadata: Metadata = {
   description:
     'Browse photos of Kabsat La Union — beachfront dining, Ilocano dishes, signature cocktails, live music nights, and stunning La Union sunsets.',
   alternates: {
-    canonical: 'https://kabsatlaunion.ph/gallery',
+    canonical: 'https://www.kabsatlaunion.com.ph/gallery',
   },
   openGraph: {
     title: 'Gallery — Kabsat La Union',
     description:
       'See Kabsat La Union through our lens — beachfront dining, sunset views, signature dishes, cocktails, and live music in San Juan, La Union.',
-    url: 'https://kabsatlaunion.ph/gallery',
+    url: 'https://www.kabsatlaunion.com.ph/gallery',
     images: [
       {
         url: 'https://picsum.photos/seed/kabsat-gallery-og/1200/630',

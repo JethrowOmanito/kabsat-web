@@ -83,13 +83,13 @@ export const metadata: Metadata = {
   description:
     'Kabsat La Union is a beachfront Filipino restaurant in Urbiztondo, San Juan, La Union. Enjoy fresh seafood, Ilocano classics, handcrafted cocktails, and unforgettable sunset views.',
   alternates: {
-    canonical: 'https://kabsatlaunion.ph',
+    canonical: 'https://www.kabsatlaunion.com.ph',
   },
   openGraph: {
     title: 'Kabsat La Union — Filipino Kitchen & Bar by the Beach',
     description:
       'Beachfront dining in San Juan, La Union. Fresh seafood, Ilocano classics, handcrafted cocktails, and sunset views.',
-    url: 'https://kabsatlaunion.ph',
+    url: 'https://www.kabsatlaunion.com.ph',
     images: [
       {
         url: 'https://picsum.photos/seed/kabsat-home/1200/630',

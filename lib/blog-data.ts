@@ -194,7 +194,7 @@ export const blogPosts: BlogPost[] = [
 
 <p><strong>Price range:</strong> ₱₱ — Very good value for the quality delivered.</p>
 
-<p><strong>Contact:</strong> +63 917 556 5116 · hello@kabsatlaunion.ph · <a href="https://kabsatlaunion.ph">kabsatlaunion.ph</a></p>
+<p><strong>Contact:</strong> +63 917 556 5116 · hello@kabsatlaunion.ph · <a href="https://www.kabsatlaunion.com.ph">www.kabsatlaunion.com.ph</a></p>
 
 <h2>2. The Flotsam & Jetsam Artist Beach Hostel</h2>
 <p>One of La Union's original institutions, the Flotsam (as locals call it) serves excellent all-day breakfast, healthy bowls, and cold drinks in a bohemian, art-covered space that doubles as a surf hostel. Not the place for a fancy dinner, but perfect for morning acai bowls and strong coffee before a surf session.</p>

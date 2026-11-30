@@ -20,7 +20,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://kabsatlaunion.ph'),
+  metadataBase: new URL('https://www.kabsatlaunion.com.ph'),
   title: {
     template: '%s | Kabsat La Union',
     default: 'Kabsat La Union — Filipino Kitchen & Bar by the Beach',
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_PH',
-    url: 'https://kabsatlaunion.ph',
+    url: 'https://www.kabsatlaunion.com.ph',
     siteName: 'Kabsat La Union',
     title: 'Kabsat La Union — Filipino Kitchen & Bar by the Beach',
     description:
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     images: ['https://picsum.photos/seed/kabsat-og/1200/630'],
   },
   alternates: {
-    canonical: 'https://kabsatlaunion.ph',
+    canonical: 'https://www.kabsatlaunion.com.ph',
   },
   robots: {
     index: true,
@@ -83,7 +83,7 @@ const restaurantJsonLd = {
   name: 'Kabsat La Union',
   description:
     'A beachfront Filipino restaurant and bar in Urbiztondo, San Juan, La Union, Philippines, serving Ilocano classics, fresh seafood, and handcrafted cocktails.',
-  url: 'https://kabsatlaunion.ph',
+  url: 'https://www.kabsatlaunion.com.ph',
   telephone: '+639175565116',
   email: 'hello@kabsatlaunion.ph',
   address: {

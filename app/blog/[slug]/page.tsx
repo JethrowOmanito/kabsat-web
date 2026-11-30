@@ -28,12 +28,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: post.title,
     description: post.description,
     alternates: {
-      canonical: `https://kabsatlaunion.ph/blog/${post.slug}`,
+      canonical: `https://www.kabsatlaunion.com.ph/blog/${post.slug}`,
     },
     openGraph: {
       title: `${post.title} | Kabsat La Union Blog`,
       description: post.description,
-      url: `https://kabsatlaunion.ph/blog/${post.slug}`,
+      url: `https://www.kabsatlaunion.com.ph/blog/${post.slug}`,
       type: 'article',
       publishedTime: post.publishedAt,
       tags: post.tags,
@@ -91,12 +91,12 @@ export default async function BlogPostPage({ params }: PageProps) {
       name: 'Kabsat La Union',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://kabsatlaunion.ph/logo.png',
+        url: 'https://www.kabsatlaunion.com.ph/logo.png',
       },
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': `https://kabsatlaunion.ph/blog/${post.slug}`,
+      '@id': `https://www.kabsatlaunion.com.ph/blog/${post.slug}`,
     },
   };
 
@@ -181,7 +181,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                 </p>
                 <div className="flex gap-3 flex-wrap">
                   <a
-                    href={`https://www.facebook.com/sharer/sharer.php?u=https://kabsatlaunion.ph/blog/${post.slug}`}
+                    href={`https://www.facebook.com/sharer/sharer.php?u=https://www.kabsatlaunion.com.ph/blog/${post.slug}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium px-4 py-2 rounded-full transition-colors"
@@ -189,7 +189,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                     Share on Facebook
                   </a>
                   <a
-                    href={`https://twitter.com/intent/tweet?url=https://kabsatlaunion.ph/blog/${post.slug}&text=${encodeURIComponent(post.title)}`}
+                    href={`https://twitter.com/intent/tweet?url=https://www.kabsatlaunion.com.ph/blog/${post.slug}&text=${encodeURIComponent(post.title)}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="bg-sky-500 hover:bg-sky-600 text-white text-sm font-medium px-4 py-2 rounded-full transition-colors"

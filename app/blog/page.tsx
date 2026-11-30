@@ -8,13 +8,13 @@ export const metadata: Metadata = {
   description:
     'Stories, travel guides, and tips from Kabsat La Union — your resource for exploring San Juan La Union, surfing, sunset spotting, and the best restaurants in La Union.',
   alternates: {
-    canonical: 'https://kabsatlaunion.ph/blog',
+    canonical: 'https://www.kabsatlaunion.com.ph/blog',
   },
   openGraph: {
     title: 'Blog — Kabsat La Union',
     description:
       'Travel guides, surf tips, and foodie recommendations for San Juan, La Union from the team at Kabsat.',
-    url: 'https://kabsatlaunion.ph/blog',
+    url: 'https://www.kabsatlaunion.com.ph/blog',
     images: [
       {
         url: 'https://picsum.photos/seed/kabsat-blog-og/1200/630',

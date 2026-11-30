@@ -5,13 +5,13 @@ export const metadata: Metadata = {
   description:
     'Explore the full menu at Kabsat La Union — Ilocano classics, fresh seafood, grilled specialties, cocktails, and desserts. Beachfront dining in San Juan, La Union.',
   alternates: {
-    canonical: 'https://kabsatlaunion.ph/menu',
+    canonical: 'https://www.kabsatlaunion.com.ph/menu',
   },
   openGraph: {
     title: 'Menu — Kabsat La Union',
     description:
       'From Bagnet and Tuna Panga to handcrafted cocktails — discover the flavors of Ilocano heritage and the sea at Kabsat La Union.',
-    url: 'https://kabsatlaunion.ph/menu',
+    url: 'https://www.kabsatlaunion.com.ph/menu',
     images: [
       {
         url: 'https://picsum.photos/seed/kabsat-menu/1200/630',

@@ -6,13 +6,13 @@ export const metadata: Metadata = {
   description:
     'Learn the story of Kabsat La Union — a beachfront Filipino restaurant in San Juan, La Union built on Ilocano heritage, community, and a deep love for the sea and surf culture.',
   alternates: {
-    canonical: 'https://kabsatlaunion.ph/about',
+    canonical: 'https://www.kabsatlaunion.com.ph/about',
   },
   openGraph: {
     title: 'About Kabsat La Union',
     description:
       'Kabsat means "sibling" in Ilocano. We are a community table by the beach — celebrating Filipino flavors, supporting local fishermen and farmers.',
-    url: 'https://kabsatlaunion.ph/about',
+    url: 'https://www.kabsatlaunion.com.ph/about',
     images: [
       {
         url: 'https://picsum.photos/seed/kabsat-about/1200/630',

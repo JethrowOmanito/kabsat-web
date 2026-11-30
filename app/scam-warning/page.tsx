@@ -9,15 +9,15 @@ export const metadata: Metadata = {
     title: 'Scam Warning | Kabsat La Union',
     description:
       'Beware of fake pages and scammers posing as Kabsat La Union. Here are our only official channels.',
-    url: 'https://kabsatlaunion.ph/scam-warning',
+    url: 'https://www.kabsatlaunion.com.ph/scam-warning',
   },
-  alternates: { canonical: 'https://kabsatlaunion.ph/scam-warning' },
+  alternates: { canonical: 'https://www.kabsatlaunion.com.ph/scam-warning' },
 };
 
 const officialChannels = [
   {
     label: 'Official Website',
-    value: 'kabsatlaunion.ph',
+    value: 'www.kabsatlaunion.com.ph',
     icon: (
       <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
