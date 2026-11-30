@@ -285,4 +285,347 @@ export const blogPosts: BlogPost[] = [
 <p>La Union delivers some of the best return on investment of any Philippine weekend trip — maximum experience, minimum distance from Manila. Go once and you'll understand why it's become a monthly ritual for so many Metro Manila residents.</p>
     `.trim(),
   },
+  {
+    slug: 'ilocano-food-guide-la-union',
+    title: 'Ilocano Food Guide: Traditional Dishes You Must Try in La Union',
+    description:
+      'Discover the bold, distinctive flavors of Ilocano cuisine — the regional cooking tradition of northern Luzon that makes dining in La Union a genuinely unique experience in the Philippines.',
+    publishedAt: '2026-06-10',
+    category: 'Food & Dining',
+    tags: ['Ilocano food', 'La Union', 'Filipino cuisine', 'bagnet', 'dinakdakan', 'pinakbet'],
+    image: 'https://images.unsplash.com/photo-1536489885071-87983c3e2859?w=1200&h=630&fit=crop&q=80',
+    content: `
+<h2>Why Ilocano Food is Unlike Any Other Filipino Cuisine</h2>
+<p>The Philippines has eight major culinary traditions, each shaped by geography, indigenous culture, and centuries of trade. Ilocano cuisine — the food of the Ilocos region in northwestern Luzon, which includes La Union — stands apart for its radical honesty. Where other Philippine cuisines reach for sweetness, Ilocano food embraces the bitter, the fermented, and the deeply savory. It is cooking that respects the ingredient, wastes nothing, and delivers flavors that are bold, complex, and deeply satisfying.</p>
+
+<p>Eating in La Union gives you access to some of the most authentic Ilocano food outside of Ilocos Norte and Ilocos Sur themselves. At restaurants like <strong>Kabsat La Union</strong>, traditional recipes are executed with care — the kind of cooking that connects you directly to a food culture that has survived and evolved for hundreds of years.</p>
+
+<h2>1. Bagnet — The Crown Jewel of Ilocano Cooking</h2>
+<p>If you eat only one dish in La Union, make it bagnet. Often compared to lechon kawali, bagnet is pork belly that has been boiled until tender, dried, then deep-fried twice — the second fry at higher temperature — until the skin achieves an almost impossibly light, shattering crispiness while the meat underneath remains moist and deeply flavored.</p>
+
+<p>What separates bagnet from lechon kawali is time and technique. The drying step (often overnight) removes moisture from the skin and creates the conditions for that distinctive crunch. Properly made bagnet — the kind served at Kabsat La Union — should shatter audibly when you tap it, with crackling that dissolves like a savory wafer on your tongue.</p>
+
+<p>It is traditionally served with <em>bagoong monamon</em> (fermented fish paste) and fresh tomatoes — the saltiness and acidity perfectly cutting through the richness of the pork.</p>
+
+<h2>2. Dinakdakan — Offal Made Extraordinary</h2>
+<p>Dinakdakan is an Ilocano dish that shows the cuisine's no-waste philosophy at its finest. Made from grilled and boiled pig's face, ears, and brain, it is seasoned with calamansi, chili, and ginger, then mixed with the creamy, emulsified pig brain that serves as its dressing.</p>
+
+<p>Before you scroll past this description, understand: dinakdakan converts skeptics with every single bite. The combination of textures — chewy ear cartilage, soft face meat, creamy brain — with the bright acidity of calamansi and the heat of chili creates something genuinely addictive. It is one of the most interesting and delicious things you can eat in the Philippines.</p>
+
+<h2>3. Pinakbet — The Ilocano Vegetable Stew</h2>
+<p>Pinakbet is arguably the most famous Ilocano dish internationally — a vegetable stew built around bitter melon (<em>ampalaya</em>), eggplant, squash, okra, and long beans, seasoned with bagoong (fermented shrimp paste) and usually enriched with pork or shrimp.</p>
+
+<p>The bagoong is essential: it provides a deep, funky umami backbone that transforms simple vegetables into something complex and craveable. Every Ilocano family has their own version — some add more bitter melon for an assertive bitterness, others dial back the ampalaya for a gentler profile. A well-executed pinakbet at Kabsat La Union uses bagoong monamon (fish-based rather than shrimp-based) in the traditional Ilocano style, which gives it a distinctive character different from Tagalog versions.</p>
+
+<h2>4. Poqui-Poqui — Smoked Eggplant Perfection</h2>
+<p>Poqui-poqui is La Union's answer to the global smoked eggplant tradition — a dish that appears in Turkish, Middle Eastern, and South Asian cuisines in various forms. Eggplant is charred over an open flame until the skin blackens and the flesh softens and absorbs a deep smokiness, then it's mashed and stir-fried with eggs, onions, and tomatoes.</p>
+
+<p>The result is silky, smoky, and deeply satisfying — one of the best vegetarian dishes in Philippine cooking. Poqui-poqui is often served as a side dish alongside bagnet or grilled fish, and the contrast of the smoke with the richness of the pork is outstanding.</p>
+
+<h2>5. Grilled Seafood — Fresh from Local Fishermen</h2>
+<p>La Union's coastline means access to fish that comes off the boat and onto the grill within hours. At beachfront restaurants like Kabsat, the daily catch drives the menu — yellowfin tuna, pompano, tanigue (wahoo), red snapper, and seasonal shellfish.</p>
+
+<p>The Ilocano approach to grilling fish is minimal: a simple marinade of garlic, soy sauce, calamansi, and black pepper, then over hardwood charcoal until the skin chars and the flesh just sets. Served with a dipping sauce of bagoong, tomatoes, and fresh onions, it is one of the purest and most satisfying eating experiences in the Philippines.</p>
+
+<h2>6. Ilocano Rice Dishes</h2>
+<p>Rice is not an afterthought in Ilocano cooking — it is the center of the meal. <em>Sinanglao</em> (garlic fried rice enriched with local pork fat) is the traditional morning rice. <em>Dinengdeng</em> is a rice-based vegetable stew similar to pinakbet but lighter, made with whatever vegetables are available and seasoned simply with bagoong.</p>
+
+<h2>Where to Experience the Best Ilocano Food in La Union</h2>
+<p>For authentic Ilocano cuisine in La Union, <strong>Kabsat La Union</strong> is the definitive destination. Chef Rodel Bataoil — a native of Laoag, Ilocos Norte — draws directly from the regional tradition, using techniques and recipes passed down through generations of Ilocano home cooks and refined through professional kitchen training.</p>
+
+<p>The Bagnet at Kabsat is the standard by which all other bagnet in La Union should be measured. The Dinakdakan is handled with respect for the traditional recipe. And the daily seafood specials draw on the morning's catch from local fishermen who have been supplying the restaurant since it opened.</p>
+
+<p>Eating Ilocano food in La Union is not just a meal — it is a connection to one of the Philippines' most distinctive and proudly preserved food cultures. Come hungry, come curious, and come ready to have your assumptions about Filipino cuisine permanently expanded.</p>
+    `.trim(),
+  },
+  {
+    slug: 'where-to-stay-san-juan-la-union',
+    title: 'Where to Stay in San Juan La Union: Resorts, Hotels & Hostels Guide',
+    description:
+      'From budget surf hostels to boutique beachfront resorts, this complete accommodation guide covers every option for your San Juan, La Union stay — with insider tips on location and value.',
+    publishedAt: '2026-06-01',
+    category: 'Travel Guide',
+    tags: ['where to stay', 'San Juan', 'La Union', 'accommodation', 'resorts', 'hostels'],
+    image: 'https://images.unsplash.com/photo-1594697797606-e79a612f0dec?w=1200&h=630&fit=crop&q=80',
+    content: `
+<h2>Choosing Where to Stay in San Juan, La Union</h2>
+<p>San Juan, La Union has undergone a quiet accommodation revolution over the past decade. What was once a handful of basic guesthouses near the surf spot has expanded into a genuinely varied landscape — budget surf hostels, stylish boutique hotels, mid-range resorts, and a handful of premium beachfront properties that would not look out of place in Siargao.</p>
+
+<p>The most important decision is location: almost everything worth doing in San Juan centers on the Urbiztondo beachfront strip. Staying within walking distance of this area means you can roll out of bed and into a surf lesson, walk to the best restaurants for every meal, and watch the sunset from your room or a beachfront bar. Staying even 15 minutes away by tricycle changes the experience considerably.</p>
+
+<h2>The Best Budget Stays (Under ₱1,500/night)</h2>
+
+<h3>Surf Hostels — The Classic La Union Experience</h3>
+<p>The original accommodation category in San Juan is the surf hostel — dormitory beds and private rooms built for the surf crowd, with shared common spaces, surf board racks, and the kind of easy social atmosphere that makes solo travel here genuinely enjoyable.</p>
+
+<p>Most hostels are clustered within a five-minute walk of the surf spot. Expect clean but simple facilities, strong air conditioning in private rooms, and energetic common areas where you'll inevitably meet other surfers and travelers. Many include simple breakfast in the rate.</p>
+
+<p><strong>What to look for:</strong> Proximity to the beach (front-row to second-row), included breakfast, proper security lockers if you're bringing valuables, and decent WiFi for remote workers.</p>
+
+<h2>Mid-Range Resorts and Hotels (₱1,500–₱4,000/night)</h2>
+
+<h3>Beachfront Small Resorts</h3>
+<p>This price band represents the sweet spot for most La Union visitors — resorts with a proper swimming pool, air-conditioned rooms with private bathrooms, and enough space to feel like a genuine escape. Several excellent properties in this range sit directly on or immediately behind the beachfront road in Urbiztondo.</p>
+
+<p>The best mid-range stays offer the social energy of a hostel with the privacy and comfort of a proper hotel room. Look for properties with rooftop terraces or beachfront access, a good pool (La Union gets hot — a pool matters), and walkability to the strip's restaurants and bars.</p>
+
+<h3>Converted Boutique Properties</h3>
+<p>A growing category in San Juan is the converted boutique property — old beachfront homes and warehouses reimagined into small, design-conscious hotels. These typically have 8–15 rooms, strong interior design sensibility, and the kind of personalised service you don't get at larger resorts.</p>
+
+<p>Several of these properties have developed loyal followings among Manila creatives and design-conscious travelers who want a more distinctive experience than standard resort accommodation.</p>
+
+<h2>Premium Stays (₱4,000+ per night)</h2>
+
+<h3>Beachfront Villas and High-End Resorts</h3>
+<p>The top tier of La Union accommodation has emerged relatively recently — properties with infinity pools, sea-view suites, beach butler service, and rates that approach Boracay or Palawan prices.</p>
+
+<p>Whether these properties justify their premium depends on your priorities. If you're celebrating a honeymoon or a milestone, they absolutely do — La Union's sunsets are spectacular from a private terrace, and the quality of the surrounding restaurants and experiences can match any beach destination in the country. For a standard surf-and-eat weekend, the mid-range resorts deliver 80% of the experience at 30% of the cost.</p>
+
+<h2>Practical Tips for Booking</h2>
+
+<strong>Book at least 3–4 weeks ahead for peak weekends:</strong>
+<p>Good properties in San Juan fill up fast for holiday weekends — Holy Week, Chinese New Year, Christmas period, and the June–August summer season. Last-minute weekend arrivals often find the best options fully booked.</p>
+
+<strong>Check the exact address before booking:</strong>
+<p>Not everything marketed as "San Juan La Union" is conveniently located for the Urbiztondo surf spot and restaurant scene. Some properties are 10–20 minutes by tricycle from the action. Read the map, not just the description.</p>
+
+<strong>Direct booking often beats OTAs:</strong>
+<p>Many smaller properties in La Union offer better rates, room upgrades, or complimentary breakfast when you book directly via Facebook or phone — particularly for longer stays of three nights or more.</p>
+
+<h2>Getting the Most from Your Stay</h2>
+<p>Whatever accommodation you choose, make dining at <strong>Kabsat La Union</strong> a non-negotiable. The beachfront restaurant is open daily from 8 AM to midnight — perfect for arrival-night dinner, lazy post-surf lunches, and the sunset ritual that every La Union visitor should experience at least once. Reserve a table in advance for weekend evenings, particularly if you're arriving in a group.</p>
+
+<p>San Juan, La Union is a place that rewards slow travel. Two or three nights — with time to surf in the morning, explore in the afternoon, and eat well in the evening — will leave you better rested and more genuinely recharged than most beach destinations in the Philippines.</p>
+    `.trim(),
+  },
+  {
+    slug: 'la-union-day-trip-from-manila',
+    title: 'La Union from Manila: Complete Day Trip & Weekend Travel Guide',
+    description:
+      'La Union from Manila: 3 hours via TPLEX. Complete 2026 guide — routes, toll costs (₱700–₱900), bus options, and a full day trip itinerary including lunch at Kabsat La Union.',
+    publishedAt: '2026-05-25',
+    category: 'Travel Guide',
+    tags: ['La Union from Manila', 'day trip', 'TPLEX', 'how to get to La Union', 'travel'],
+    image: 'https://images.unsplash.com/photo-1542213493895-edf5b94f5a96?w=1200&h=630&fit=crop&q=80',
+    content: `
+<h2>Manila to La Union: Closer Than You Think</h2>
+<p>One of the most underrated facts about La Union is how close it sits to Metro Manila. Via the Tarlac–Pangasinan–La Union Expressway (TPLEX), the drive from Quezon City to the surf spot in Urbiztondo, San Juan can be completed in as little as three hours on a clear road. Compare that to the five-to-six-hour trip to Batangas beaches, the eight-hour drive to Sagada, or the flight-and-transit required to reach Siargao, and La Union starts to look like Northern Luzon's best-kept secret.</p>
+
+<p>This proximity makes La Union genuinely viable as a day trip from Manila — though most people who come for a day end up wishing they had stayed for the weekend.</p>
+
+<h2>Getting There by Car (Recommended)</h2>
+
+<h3>The Route</h3>
+<p>From Metro Manila (Quezon City or Makati), take the North Luzon Expressway (NLEX) north toward Pampanga. Connect to the Subic–Clark–Tarlac Expressway (SCTEX) and then onto TPLEX heading north. Take the <strong>Rosario, La Union exit</strong> and follow the national highway north through San Fernando City, then continue along the coastal road to San Juan, La Union.</p>
+
+<p>The full distance is approximately 270 km. With normal traffic and no major stops, you can expect:</p>
+<ul>
+<li><strong>Weekday/early morning departure (before 6 AM):</strong> 2.5–3 hours</li>
+<li><strong>Friday evening departure (after 8 PM):</strong> 3–3.5 hours</li>
+<li><strong>Saturday morning departure (8–10 AM):</strong> 4–5 hours due to Luzon traffic</li>
+<li><strong>Sunday return (3–5 PM):</strong> Expect 5+ hours — the southbound weekend crush is real</li>
+</ul>
+
+<h3>Toll Costs</h3>
+<p>Budget approximately ₱700–₱900 in total toll fees for the round trip via NLEX-SCTEX-TPLEX. Bring exact change or load your EasyTrip/Autosweep RFID ahead of time to avoid queues.</p>
+
+<h3>Fuel</h3>
+<p>The round trip covers roughly 540 km. A mid-size sedan will use approximately 35–45 liters of fuel — budget ₱2,500–₱3,500 depending on current fuel prices and your vehicle's efficiency.</p>
+
+<h2>Getting There by Bus</h2>
+<p>Several bus companies run regular services from Metro Manila to La Union:</p>
+
+<ul>
+<li><strong>Partas:</strong> Services from Pasay (Libertad) and Cubao terminal to San Fernando, La Union. Travel time approximately 4–5 hours. Fare ₱400–₱600.</li>
+<li><strong>Farinas Transit:</strong> Similar routes and pricing to Partas.</li>
+<li><strong>RCJ Bus Lines:</strong> Operates primarily from Cubao.</li>
+</ul>
+
+<p>From the San Fernando bus terminal, take a tricycle or van to San Juan / Urbiztondo — approximately 30 minutes and ₱50–₱100. Alternatively, some buses route directly to San Juan town proper.</p>
+
+<h2>Getting There by Van (Fastest Option)</h2>
+<p>The fastest non-driving option is to book a seat in a Manila-to-La Union tourist van. Several operators run door-to-door service from Manila pickup points to Urbiztondo beach. Typical travel time is 3–3.5 hours, fares range from ₱600–₱900 per person. Book at least a day ahead for weekend services.</p>
+
+<h2>Is a Day Trip Worth It?</h2>
+<p>A day trip to La Union is absolutely doable — but you will spend roughly 6–7 hours in the car and only 5–6 hours at the destination. That's enough time to surf (or watch), have a proper Ilocano lunch at <strong>Kabsat La Union</strong>, watch the sunset, and head back.</p>
+
+<p>The honest answer: La Union is worth more than a day trip. Two nights gives you Saturday morning surfing, Saturday afternoon exploration, the Saturday sunset and dinner ritual, Sunday morning at the beach, and Sunday brunch before the drive home. That is the complete La Union experience — and it is genuinely one of the best short breaks available to Manila residents.</p>
+
+<h2>Tips for a Smooth Trip</h2>
+
+<strong>Leave before 6 AM for day trips:</strong>
+<p>An early departure maximises your beach time and avoids both the Luzon morning traffic and the midday crowd. You'll arrive by 9 AM with a full day ahead.</p>
+
+<strong>Book dinner in advance:</strong>
+<p>If you're arriving on a weekend, book a table at Kabsat La Union before you leave Manila. The restaurant fills quickly on Saturday evenings and you don't want to arrive after a four-hour drive to find a 45-minute wait.</p>
+
+<strong>Pack for all conditions:</strong>
+<p>La Union weather is unpredictable. Bring reef-safe sunscreen, a rain jacket or poncho, and layers for the drive back in air-conditioned vehicles. The beach can be surprisingly breezy in the evenings.</p>
+
+<strong>Sunday return strategy:</strong>
+<p>Leave San Juan by 12:00–1:00 PM to hit the Manila southbound traffic at its most manageable. Alternatively, leave after 7 PM and dine at Kabsat while the worst of the traffic clears.</p>
+
+<h2>What to Do on a Day Trip</h2>
+<p>If you have just one day, here's the ideal sequence:</p>
+<ul>
+<li><strong>9:00 AM:</strong> Arrive, check in or drop bags, head straight to the beach</li>
+<li><strong>10:00 AM–12:00 PM:</strong> Morning surf lesson or beach time</li>
+<li><strong>12:30 PM:</strong> Lunch at Kabsat La Union — Bagnet, Tuna Panga, and fresh buko juice</li>
+<li><strong>2:00–4:30 PM:</strong> Explore the beachfront strip, shop local stalls, rest</li>
+<li><strong>5:00 PM:</strong> Sunset at the beach or from a beachfront bar</li>
+<li><strong>6:00–7:30 PM:</strong> Dinner at Kabsat or a quick second round</li>
+<li><strong>8:00 PM:</strong> Head back to Manila</li>
+</ul>
+
+<p>La Union from Manila is one of the best arguments for living in Northern Philippines. Three hours away, a completely different world — and one of the most genuine, least-packaged beach towns in the country. Go at least once. You'll go back.</p>
+    `.trim(),
+  },
+  {
+    slug: 'kabsat-la-union-beachfront-restaurant-guide',
+    title: 'Kabsat La Union: Your Complete Guide to San Juan\'s Best Beachfront Restaurant',
+    description:
+      'Everything you need to know before visiting Kabsat La Union — what to order, when to go, how to reserve, and why this beachfront Filipino restaurant has become essential to any La Union trip.',
+    publishedAt: '2026-05-18',
+    category: 'About Kabsat',
+    tags: ['Kabsat La Union', 'restaurant guide', 'San Juan La Union', 'beachfront dining', 'what to order'],
+    image: 'https://images.unsplash.com/photo-1489710020360-66e504159b43?w=1200&h=630&fit=crop&q=80',
+    content: `
+<h2>Why Kabsat La Union Has Become Essential</h2>
+<p>In any thriving food destination, there are restaurants that are good — and then there are restaurants that define the place. In San Juan, La Union, Kabsat has become the latter. In the years since opening, the beachfront Filipino restaurant has earned a reputation that extends well beyond La Union's surf community: a place where Ilocano cooking traditions are honored, where the seafood comes straight off local boats, and where the combination of food, cocktails, setting, and sunset creates experiences that guests remember for years.</p>
+
+<p>This is everything you need to know before you visit.</p>
+
+<h2>Where It Is</h2>
+<p>Kabsat La Union is located on the beachfront road in Barangay Urbiztondo, San Juan, La Union — directly on the waterfront, with outdoor seating that faces west over the South China Sea. The restaurant is approximately a 5-minute walk from the main surf spot and sits within the heart of the Urbiztondo strip's dining and nightlife cluster.</p>
+
+<p>If you're navigating by landmark: look for the restaurant with the warmly lit terrace and the sound of waves from your table. You'll find it.</p>
+
+<h2>What to Order: The Essential Dishes</h2>
+
+<h3>Bagnet</h3>
+<p>Non-negotiable. Double-fried pork belly with shatteringly crispy skin and juicy, deeply savory meat. Served with fresh tomatoes, onions, and bagoong monamon (fermented fish paste). Order one for the table immediately — it often sells out on busy evenings.</p>
+
+<h3>Tuna Panga</h3>
+<p>Whole yellowfin tuna jaw, grilled over hardwood charcoal until the outside chars and the collagen-rich meat inside falls from the bone. One of the most satisfying fish dishes you'll eat in the Philippines. Served with garlic rice and a dipping sauce of soy-calamansi.</p>
+
+<h3>Wagyu Beef Sisig</h3>
+<p>A premium riff on the Kapampangan classic, made with wagyu beef and served sizzling on cast iron. The richness of the wagyu adds a different dimension to the familiar sisig flavor profile. Order it with a cold beer or one of the restaurant's cocktails.</p>
+
+<h3>Dinakdakan</h3>
+<p>For the adventurous: pig's face and ear, grilled and boiled, dressed with calamansi, chili, ginger, and the creamy richness of pig brain. An authentic Ilocano delicacy that converts skeptics within the first bite. Not on every menu in La Union — at Kabsat it's done properly.</p>
+
+<h3>Fresh Lumpia</h3>
+<p>Hand-rolled fresh spring rolls filled with local vegetables, heart of palm, and choice of filling. The wrapper is paper-thin. Light, bright, and an excellent starter while you wait for the heavier dishes.</p>
+
+<h3>Kabsat Sunset Cocktail</h3>
+<p>The signature drink: Tanduay rum, fresh passion fruit, calamansi juice, and ginger beer. Named for the view from the outdoor terrace. Sweet, sour, lightly spiced, and deeply refreshing. Order the first one as the sun begins to drop.</p>
+
+<h2>Best Time to Visit</h2>
+
+<h3>For Sunset (Essential)</h3>
+<p>Arrive at Kabsat by 5:00–5:30 PM to secure an outdoor terrace seat for the sunset. On clear days, the view from the beachfront terrace is one of the most beautiful in the Philippines — the sun dropping directly into the South China Sea as surfers catch their last waves of the day. This moment, with a cocktail in hand, is the defining La Union experience.</p>
+
+<h3>For Dinner</h3>
+<p>Kitchen runs until midnight. Peak hours are 7:00–10:00 PM on weekend evenings. If you arrive without a reservation on a Saturday night, expect a 20–30 minute wait during peak season. Book ahead via Facebook Messenger or call +63 917 556 5116.</p>
+
+<h3>For Lunch</h3>
+<p>Lunch (from 8:00 AM) is a more relaxed experience — quieter tables, the same full menu, and the beach at its most beautiful in the morning light. Post-surf lunch here has become something of a ritual for the local surf community.</p>
+
+<h2>Making a Reservation</h2>
+<p>For weeknight dinners and weekend lunches, walk-ins are usually fine. For Saturday and Sunday evenings, particularly from June through August and during holiday weekends (Holy Week, Christmas), reservations are strongly recommended.</p>
+
+<p>To reserve:</p>
+<ul>
+<li><strong>Facebook:</strong> Message @kabsatlaunion on Facebook Messenger (fastest response)</li>
+<li><strong>Phone:</strong> +63 917 556 5116</li>
+<li><strong>Email:</strong> Kabsatlaunion@gmail.com</li>
+<li><strong>Online form:</strong> <a href="/contact">kabsatlaunion.ph/contact</a></li>
+</ul>
+
+<h2>What to Expect</h2>
+<p>Kabsat operates at the intersection of casual beach dining and genuine culinary ambition — relaxed enough that you can come in boardshorts after a surf session, but polished enough that it's appropriate for a celebration dinner. The service is warm and attentive. The pace is unhurried. Live acoustic music plays on Friday and Saturday evenings from 7:00 PM.</p>
+
+<p>A full dinner for two — two shared starters, two mains, two cocktails, dessert — typically runs ₱1,200–₱1,800. Exceptional value for the quality of food and the setting.</p>
+
+<h2>One Final Note</h2>
+<p>La Union has dozens of restaurants. Many are good. But Kabsat is the one that visitors mention when they describe why they came back to San Juan a second, third, and fourth time. It is a place that does what all great restaurants do: it makes you feel that being here, eating this, watching this sunset, was exactly the right decision. That is a rarer quality than it sounds.</p>
+
+<p>Visit us. We'll save you a table by the water.</p>
+    `.trim(),
+  },
+  {
+    slug: 'la-union-family-travel-guide',
+    title: 'La Union with Kids: A Family Travel Guide to San Juan',
+    description:
+      'Bringing the family to La Union? This guide covers kid-friendly beaches, activities, restaurants, and everything you need to know for a smooth and memorable family trip to San Juan.',
+    publishedAt: '2026-05-12',
+    category: 'Travel Guide',
+    tags: ['La Union family', 'kids', 'family travel', 'San Juan', 'Philippines beach', 'family friendly'],
+    image: 'https://images.unsplash.com/photo-1639526473371-e68e5336df56?w=1200&h=630&fit=crop&q=80',
+    content: `
+<h2>La Union Is a Great Family Destination — Here's Why</h2>
+<p>San Juan, La Union has a reputation as a surfer's town, but it is far more accessible and family-friendly than that image suggests. The beach is sandy and generally calm enough for young swimmers during flat spells. The food scene has strong options for children alongside more adventurous adult eating. The drive from Manila is short enough to not be a nightmare with young children. And the overall pace of the place — relaxed, unhurried, genuinely Filipino — is exactly right for families wanting a break that feels like an escape rather than a logistics challenge.</p>
+
+<p>Here's everything you need to know to plan a great family trip.</p>
+
+<h2>Beach Safety for Kids</h2>
+<p>Urbiztondo Beach has a year-round surf break, which means conditions vary. Here is what parents need to know:</p>
+
+<ul>
+<li><strong>When to swim vs. when to watch:</strong> During flat conditions (April, May, early June), the water is calm and perfect for young children to play and swim. During surf season (July–October), the waves can be powerful — keep young children to the shallows or swim in areas away from the surf zone.</li>
+<li><strong>Rip currents:</strong> La Union can have rip currents, particularly after periods of strong swell. Teach older children to swim parallel to shore if caught in a current, and always swim near other people.</li>
+<li><strong>Sun protection:</strong> The tropical sun in La Union is strong year-round. Reef-safe sunscreen, UV-protective rash guards, and hats are essential for children. Reapply every 90 minutes.</li>
+<li><strong>Best beach areas for families:</strong> Look for calmer stretches north of the main surf break, away from the board rental and surf school areas where waves are more consistent and there's more board traffic.</li>
+</ul>
+
+<h2>Kid-Friendly Activities</h2>
+
+<h3>Beginner Surf Lessons for Older Kids</h3>
+<p>Children aged 8 and above can comfortably participate in beginner surf lessons along the Urbiztondo strip. Most surf schools accommodate children and have age-appropriate instruction. Two hours of paddling and wave-catching in gentle conditions is one of the best activities available for active children in La Union — they'll talk about it for months.</p>
+
+<h3>Beach Games and Activities</h3>
+<p>All the classic beach activities — castle building, boogie boarding, frisbee, volleyball — are available with equipment rental from beach vendors along the strip. The wide, flat sections of Urbiztondo Beach are perfect for active play.</p>
+
+<h3>Motorbike or Tricycle Exploration</h3>
+<p>Older children love the exploration opportunities beyond the beach strip. Rent a tricycle or motorbike (with children as passengers, not drivers) and head to the hills above San Juan for waterfalls, farms, and mountain views. The drive itself — through rice fields and small villages — is an education in rural Philippine life that no hotel activity can replicate.</p>
+
+<h3>Night Market and Local Culture</h3>
+<p>Weekend evening markets along the La Union strip are genuinely fun for children and adults alike — local food, handmade crafts, local musicians, and the social energy of a Filipino beach town at night. Safe, walkable, and a far more authentic experience than a resort kids' club.</p>
+
+<h2>Family Dining in La Union</h2>
+<p>Eating with children in La Union is easy — Filipino food is naturally family-oriented, portions are typically shared, and most restaurants are relaxed about young diners.</p>
+
+<p><strong>Kabsat La Union</strong> is an excellent choice for families with children. The kitchen's Filipino classics — garlic rice, grilled fish, Halo-Halo, buko shake, pancit — are dishes children know and love, while parents can explore the Ilocano specialties and cocktail menu. The outdoor beachfront setting means children have space to move, and the warm, unhurried service is well-suited to family pacing.</p>
+
+<p>Kabsat's Halo-Halo has become a favourite with younger visitors — the combination of shaved ice, sweet beans, jellies, ube ice cream, and leche flan is a complete Filipino dessert education in a single glass.</p>
+
+<h2>What to Pack for a Family Trip</h2>
+<ul>
+<li>Reef-safe sunscreen (at least SPF 50) — this is the most important item</li>
+<li>UV-protective rash guards for the children</li>
+<li>Waterproof sandals with heel straps (better than flip-flops for kids on wet, rocky surfaces)</li>
+<li>Dry bags for phones and valuables at the beach</li>
+<li>Insect repellent (evenings can have mosquitoes, especially near vegetation)</li>
+<li>A small first-aid kit including antiseptic, bandages, and antihistamine</li>
+<li>Snacks for the drive (the TPLEX has rest stops, but bringing your own saves time)</li>
+<li>Entertainment for the car — 3 hours can feel long with young children</li>
+</ul>
+
+<h2>Practical Family Tips</h2>
+
+<strong>Book accommodation with a pool:</strong>
+<p>A property with a pool is significantly more flexible for family travel — when the sea is rough, children have somewhere to swim. When the youngest ones need a nap, parents can rotate beach and pool time. The pool also takes the pressure off wave conditions for non-swimming ages.</p>
+
+<strong>Bring a car seat:</strong>
+<p>If you're driving with infants or toddlers, bring your own car seat. Rental and local tricycle travel cannot be relied upon for appropriate child restraints.</p>
+
+<strong>Stay at least two nights:</strong>
+<p>One night is not enough for a family trip — the logistics of travel day eat too much of the experience. Two nights means a full day on the beach, evening entertainment, and a relaxed Sunday before heading home. Children settle in better with a second day in the same place.</p>
+
+<h2>The Bottom Line</h2>
+<p>La Union with children is a genuinely great family holiday — active, culturally rich, safe, and close to Manila. The beach, the surf culture, the food, and the warm community welcome families exactly as they welcome everyone else. Bring the kids, stay for two nights, and make dinner at Kabsat La Union the anchor of each evening.</p>
+
+<p>The Halo-Halo alone is worth the drive.</p>
+    `.trim(),
+  },
 ];
