@@ -232,8 +232,8 @@ export default async function BlogPostPage({ params }: PageProps) {
                     </a>
                   </p>
                   <p>
-                    <a href="mailto:hello@kabsatlaunion.ph" className="text-ocean hover:text-coral transition-colors">
-                      hello@kabsatlaunion.ph
+                    <a href="mailto:kabsatlaunion@gmail.com" className="text-ocean hover:text-coral transition-colors">
+                      kabsatlaunion@gmail.com
                     </a>
                   </p>
                   <p className="text-gray-500 text-xs mt-3">

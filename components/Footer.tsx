@@ -105,11 +105,11 @@ export default function Footer() {
                 </svg>
                 +63 917 556 5116
               </a>
-              <a href="mailto:hello@kabsatlaunion.ph" className="flex items-center gap-2.5 text-ivory/40 hover:text-gold transition-colors">
+              <a href="mailto:kabsatlaunion@gmail.com" className="flex items-center gap-2.5 text-ivory/40 hover:text-gold transition-colors">
                 <svg className="w-4 h-4 flex-shrink-0 text-gold/50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
-                hello@kabsatlaunion.ph
+                kabsatlaunion@gmail.com
               </a>
               <div className="pt-3">
                 <Link

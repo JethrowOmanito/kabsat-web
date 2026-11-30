@@ -85,7 +85,7 @@ const restaurantJsonLd = {
     'A beachfront Filipino restaurant and bar in Urbiztondo, San Juan, La Union, Philippines, serving Ilocano classics, fresh seafood, and handcrafted cocktails.',
   url: 'https://www.kabsatlaunion.com.ph',
   telephone: '+639175565116',
-  email: 'hello@kabsatlaunion.ph',
+  email: 'kabsatlaunion@gmail.com',
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'North Shore, Barangay Urbiztondo',

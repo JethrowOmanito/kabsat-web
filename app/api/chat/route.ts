@@ -12,7 +12,7 @@ KEY INFORMATION ABOUT KABSAT LA UNION:
 - Cuisine: Ilocano classics, fresh seafood, grilled specialties, handcrafted cocktails
 - Location: North Shore, Barangay Urbiztondo, San Juan, La Union, Philippines
 - Phone: +63 917 556 5116
-- Email: hello@kabsatlaunion.ph
+- Email: kabsatlaunion@gmail.com
 - Website: www.kabsatlaunion.com.ph
 - Facebook: www.facebook.com/kabsatlaunion
 - Instagram: instagram.com/kabsatlaunion
@@ -155,7 +155,7 @@ export async function POST(req: NextRequest) {
     }
 
     return NextResponse.json(
-      { error: 'Our AI assistant is unavailable right now. Please reach us at +63 917 556 5116 or hello@kabsatlaunion.ph.' },
+      { error: 'Our AI assistant is unavailable right now. Please reach us at +63 917 556 5116 or kabsatlaunion@gmail.com.' },
       { status: 503 }
     );
   } catch (error) {
@@ -171,7 +171,7 @@ export async function POST(req: NextRequest) {
     }
 
     return NextResponse.json(
-      { error: 'Something went wrong with our AI assistant. Please contact us directly at hello@kabsatlaunion.ph or call +63 917 556 5116.' },
+      { error: 'Something went wrong with our AI assistant. Please contact us directly at kabsatlaunion@gmail.com or call +63 917 556 5116.' },
       { status: 500 }
     );
   }

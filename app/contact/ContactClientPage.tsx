@@ -315,7 +315,7 @@ export default function ContactClientPage() {
                   </div>
                   <div>
                     <p className="font-semibold text-gray-900">Email</p>
-                    <a href="mailto:hello@kabsatlaunion.ph" className="text-ocean hover:text-coral transition-colors text-sm">hello@kabsatlaunion.ph</a>
+                    <a href="mailto:kabsatlaunion@gmail.com" className="text-ocean hover:text-coral transition-colors text-sm">kabsatlaunion@gmail.com</a>
                   </div>
                 </div>
               </div>

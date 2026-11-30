@@ -36,7 +36,7 @@ const faqs = [
   {
     question: 'Can I host private events at Kabsat?',
     answer:
-      'Yes! We accommodate private events for groups of 10 or more, including birthday celebrations, anniversaries, company team dinners, and post-surf parties. Contact us at hello@kabsatlaunion.ph or message us on Facebook to discuss your event.',
+      'Yes! We accommodate private events for groups of 10 or more, including birthday celebrations, anniversaries, company team dinners, and post-surf parties. Contact us at kabsatlaunion@gmail.com or message us on Facebook to discuss your event.',
   },
   {
     question: 'Do you have beachfront seating?',
@@ -160,7 +160,7 @@ export default function FAQSection() {
               Call Us
             </a>
             <a
-              href="mailto:hello@kabsatlaunion.ph"
+              href="mailto:kabsatlaunion@gmail.com"
               className="inline-block border border-stone/25 text-stone/60 text-xs tracking-widest uppercase px-6 py-3 hover:border-stone/50 hover:text-stone transition-all duration-200"
             >
               Email Us
